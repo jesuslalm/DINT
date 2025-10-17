@@ -1,0 +1,17 @@
+﻿<Window x:Class="A3._1._1_FormularioStackPanel.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:A3._1._1_FormularioStackPanel"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Button x:Name="ACEPTARBUTTON" Content="ACEPTAR" HorizontalAlignment="Left" Height="45" Margin="404,360,0,0" VerticalAlignment="Top" Width="172" Click="ACEPTARBUTTON_Click" FontSize="20"/>
+        <Button x:Name="CANCELARBUTTON" Content="CANCELAR" HorizontalAlignment="Left" Height="45" Margin="611,360,0,0" VerticalAlignment="Top" Width="172" Click="ACEPTARBUTTON_Click" FontSize="20"/>
+        <TextBox x:Name="TEXTBOXNOMBRE" HorizontalAlignment="Left" Height="34" Margin="24,54,0,0" TextWrapping="Wrap" Text="NOMBRE" VerticalAlignment="Top" Width="728" FontSize="24"/>
+        <TextBox x:Name="TEXTBOXNOMBRE_Copiar" HorizontalAlignment="Left" Height="34" Margin="25,176,0,0" TextWrapping="Wrap" Text="DIRECCION" VerticalAlignment="Top" Width="728" FontSize="24"/>
+        <TextBox x:Name="TEXTBOXNOMBRE_Copiar1" HorizontalAlignment="Left" Height="34" Margin="33,282,0,0" TextWrapping="Wrap" Text="CORREO" VerticalAlignment="Top" Width="728" FontSize="24" TextChanged="TEXTBOXNOMBRE_Copiar1_TextChanged"/>
+
+    </Grid>
+</Window>
